@@ -13,7 +13,7 @@ one asset into another.
 
 ## Documentation
 
-- [CDP API Documentation](https://docs.cdp.coinbase.com/platform-apis/docs/welcome)
+- [CDP API Documentation](https://docs.cdp.coinbase.com/api/docs/welcome)
 - [CDP SDK Python Documentation](https://coinbase.github.io/cdp-sdk-python/)
 
 ## Requirements
